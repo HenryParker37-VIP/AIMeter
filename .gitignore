@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+backups/
+build-logs/
+graphify-out/
+*.app/
+*.dmg
+*.sqlite*
+*.log
+.env*
+*.jsonl
+*.xcuserstate
+xcuserdata/
